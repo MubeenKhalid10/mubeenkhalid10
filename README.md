@@ -59,11 +59,6 @@ An intelligent voice automation system designed for automated calling, conversat
 
 **Technologies:** Python, Pipecat, PostgreSQL, AI Voice APIs
 
-### Telco Customer Churn Prediction
-A machine learning project focused on identifying customers likely to discontinue a telecommunications service using predictive analytics.
-
-**Technologies:** Python, Pandas, Scikit-learn, Machine Learning
-
 ---
 
 ## 📊 GitHub Stats
